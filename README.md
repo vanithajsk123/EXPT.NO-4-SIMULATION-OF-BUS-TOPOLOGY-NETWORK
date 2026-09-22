@@ -58,6 +58,7 @@ $ns at 5.0 "finish"
 $ns run
  
 # OUTPUT
+<img width="1115" height="913" alt="Screenshot 2026-09-22 090059" src="https://github.com/user-attachments/assets/b7f6c0a0-bce6-4315-8856-546ca5b8328e" />
 
 
 # RESULT
